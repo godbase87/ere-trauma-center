@@ -1,0 +1,10 @@
+<resources>
+    <style name="AppTheme" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">#244A78</item>
+        <item name="colorPrimaryVariant">#173454</item>
+        <item name="colorSecondary">#D5AE62</item>
+        <item name="android:fontFamily">sans</item>
+        <item name="android:statusBarColor">#173454</item>
+        <item name="android:navigationBarColor">#173454</item>
+    </style>
+</resources>
